@@ -1,6 +1,8 @@
 # Prerequisites
 All of the following commands should work in bash on Linux and macos, as well as PowerShell on Windows. You must have a working installation of rsync and, for certain commands, ruby or perl.
 
+In each of the following commands `$TREE` refers to the name of the rsync tree you are connecting to (such as `ht_text_pd`), and `$LOCAL_PATH` is the path on your local filesystem you want to write the dataset to.
+
 # Syncing a full dataset
 > `rsync --copy-links --delete --ignore-errors --recursive --times --verbose datasets.hathitrust.org::$TREE $LOCAL_PATH`
 
