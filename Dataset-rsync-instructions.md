@@ -5,7 +5,7 @@ All of the following commands should work in bash on Linux and macos, as well as
 > `rsync --copy-links --delete --ignore-errors --recursive --times --verbose datasets.hathitrust.org::$TREE $LOCAL_PATH`
 
 # Sync a list of IDs
-## Generate list of paths from list of HathiTrust Volume IDs
+## Step 1: generate list of paths from list of HathiTrust Volume IDs
 id_list.txt must be a plain text file containing one HathiTrust Volume ID per line, with Unix line endings and no other encoding (URL esaping, quotes, etc)
 
 ### w/ ruby
