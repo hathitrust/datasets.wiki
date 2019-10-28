@@ -20,3 +20,6 @@ First install `File::Pairtree` CPAN module
 
 ## Step 2: sync files
 > `rsync --copy-links --delete --ignore-errors --recursive --times --verbose --files-from=path_list.txt datasets.hathitrust.org::$TREE $LOCAL_PATH`
+
+## Step 3: sync metadata
+> `rsync --copy-links  --times --verbose datasets.hathitrust.org::$TREE/*.json.gz $LOCAL_PATH`
