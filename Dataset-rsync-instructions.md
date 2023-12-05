@@ -26,7 +26,7 @@ Then run:
 > `python ids_to_ppath.py < id_list.txt > path_list.txt`
 
 ### w/ ruby
-First run `gem install rpairtree` to install the pairtree gem. (the `r` is required, as the version without the `r` is broken)
+First run `gem install pairtree` to install the pairtree gem.
 > `ruby -e 'require "pairtree";ARGF.each {|l|l.chomp!;n,i=l.split(/\./,2);puts "#{n}/pairtree_root/#{Pairtree::Path.id_to_path i}"}' id_list.txt > path_list.txt`
 
 ### w/ perl
