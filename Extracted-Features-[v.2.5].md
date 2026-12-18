@@ -61,3 +61,9 @@ Node objects (0 to more node properties)
 Arrays that list node objects
 
 Term: A label for a particular node
+
+## Feature File Documentation
+
+### Repeating terms
+
+Some terms in the Extracted Features files repeat, and their values depend on their context within the file. The repeating terms are described below.
