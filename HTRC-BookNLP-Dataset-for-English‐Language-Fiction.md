@@ -117,33 +117,43 @@ Note: make sure you first create the folder to which you'll rsync the data, here
 
 In addition to the above command syntax, to download only data for certain volumes, you'll first need a list of HathiTrust identifiers (HTIDs) for the volumes you'd like data for. Once you have a list of IDs, you can use it to create a list of files simply by appending the three file extension types (e.g. '.entities' or '.supersense) to the end of the ID. Here is a Python function for converting a list of HTIDs to a list of HTRC ELF BookNLP Dataset filepaths:
 
-```def get_htrc_booknlp_files(htids: list, files_to_download: list):
+```
+def get_htrc_booknlp_files(htids: list, files_to_download: list):
     files_i_want = []
+    
     for id in htids:
         id = str(id)
+
         if '.supersense' in files_to_download:
             ss = id + '.supersense'
             files_i_want.append(ss)
+
         if '.entities' in files_to_download:    
             e = id + '.entities'
             files_i_want.append(e)
+
         if '.book' in files_to_download:
             b = id +'.book'
             files_i_want.append(b)
+
     # the following function substitutes characters that cannot be in filenames that occur in some HTIDs
     def ark_fix(htid: str):
         clean_htid = htid.replace(':', '+')
         clean_htid = clean_htid.replace('/','=')
         return clean_htid
+
     with open('files_i_want.txt', 'w') as f:
         for i in files_i_want:
 			i = ark_fix(i)
             f.write(i+'\n')
-    return files_i_want```
+
+    return files_i_want
+```
 
 You can use the above function to generate the needed file, files-i-want.txt, with the following Python code:
 
-```# Example for a small set of volumes:
+```
+# Example for a small set of volumes:
 htids = ['uc2.ark:/13960/fk6057d64t','mdp.39015008410345']
 desired_files = ['.book','.supersense','.entities']
 files_to_rsync = get_htrc_booknlp_files(htids, desired_files)
@@ -155,7 +165,9 @@ with open('htids_i_want.txt', 'r') as f:
         print(htid)
         htids.append(htid) 
 desired_files = ['.book','.supersense','.entities']
-files_to_rsync = get_htrc_booknlp_files(htids, desired_files)```
+files_to_rsync = get_htrc_booknlp_files(htids, desired_files)
+
+```
 
 If you need assistance doing this programmatically, please get in touch with HTRC at [htrc-help@hathitrust.org](mailto:htrc-help@hathitrust.org)! We have expertise in assembling worksets of volumes relevant to specific research questions and may even already have code or resources available to help with these tasks.
 
