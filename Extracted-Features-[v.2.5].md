@@ -8,7 +8,21 @@ All texts and metadata records were freshly processed to include substantial imp
 
 This documentation describes the structure and data in the HTRC Extracted Features 2.5 files for users of those files. The file structure and data schema for EF2.5 are identical to those for EF2.0. Because EF2.5 is designed to be updated incrementally under the same version number, it is important to include an "accessed on" date in any citations. The specific features extracted are described in more detail below.
 
-You can also refer to technical documentation of the Extracted Features 3.0 JSON-LD schema [here](https://schemas.hathitrust.org/EF_Schema_v_3.0). The schema was developed collaboratively with JSTOR-Portico, and it could be applied to data from non-HathiTrust sources to create compatible datasets. This version of the extracted features vocabulary is designed as a [linked data](https://www.w3.org/DesignIssues/LinkedData.html) standard ([JSON-LD](https://w3c.github.io/json-ld-syntax/)).  
+You can also refer to technical documentation of the Extracted Features 3.0 JSON-LD schema [here](https://schemas.hathitrust.org/EF_Schema_v_3.0). The schema was developed collaboratively with JSTOR-Portico, and it could be applied to data from non-HathiTrust sources to create compatible datasets. This version of the extracted features vocabulary is designed as a [linked data](https://www.w3.org/DesignIssues/LinkedData.html) standard ([JSON-LD](https://w3c.github.io/json-ld-syntax/)).
+
+## Data Stats
+
+| Metric | Count |
+|---|---:|
+| # of volumes represented | 18,725,868 |
+| # of pages represented | 6,867,699,164 |
+| # of tokens represented | 3,255,304,293,468 |
+| # files derived from in-copyright volumes | 9,969,251 |
+| # pages derived from in-copyright volumes | 3,561,896,776 |
+| # tokens derived from in-copyright volumes | 1,656,479,697,589 |
+| # files derived from public domain & Creative Commons volumes | 7,816,840 |
+| # pages derived from public domain & Creative Commons volumes | 2,953,027,118 |
+| # tokens derived from public domain & Creative Commons volumes | 1,424,184,749,081 |
 
 ## Downloading the files
 See [directions for Extracted Features v.2.5](https://htrc.atlassian.net/wiki/spaces/COM/pages/43288147/Downloading+Extracted+Features#EF2download)
